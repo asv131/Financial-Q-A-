@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# virtual environment
+.venv/
+
+# generated data (rebuildable)
+db/
+filings/
+output/
+
+# python
+__pycache__/
+*.pyc
+
+# editor
+.idea/
+.DS_Store

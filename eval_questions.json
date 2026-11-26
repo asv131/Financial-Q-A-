@@ -1,0 +1,11 @@
+[
+  {"q": "What was Apple's net income in fiscal 2026?", "expect": ["132,175"]},
+  {"q": "What was diluted EPS in fiscal 2026?", "expect": ["8.98"]},
+  {"q": "How much did Apple spend on research and development in fiscal 2026?", "expect": ["45,765"]},
+  {"q": "What was Apple's operating margin in fiscal 2026?", "expect": ["33.0", "32.99"]},
+  {"q": "What was the effective tax rate in fiscal 2026?", "expect": ["17.0", "16.99", "17%"]},
+  {"q": "How did total net sales change from fiscal 2025 to fiscal 2026?", "expect": ["15.1", "15%"]},
+  {"q": "What were Services net sales in fiscal 2026?", "expect": ["123,301"]},
+  {"q": "What will Apple's revenue be in fiscal 2027?", "expect": ["Not found"]},
+  {"q": "What was Microsoft's revenue in fiscal 2026?", "expect": ["Not found"]}
+]
