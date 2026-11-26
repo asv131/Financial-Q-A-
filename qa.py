@@ -11,7 +11,7 @@ client = chromadb.PersistentClient(path=str(BASE_DIR / "db"))
 col = client.get_collection("filings")
 llm = genai.Client()           # reads GEMINI_API_KEY from .env
 
-MODELS = ["gemini-3.5-flash-lite"]   # add more working names as fallbacks
+MODELS = ["gemini-3.5-flash-lite", "<second model that printed OK>"]
 
 SYSTEM = """You answer questions about a company's 10-K filing.
 Use ONLY the provided context. Cite sources like [Item 1A] or [Income Statement].
