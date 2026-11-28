@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"              # Deep financial teal/emerald accent
+backgroundColor = "#F8FAFC"           # Soft off-white canvas (reduces eye strain)
+secondaryBackgroundColor = "#FFFFFF"  # Crisp white cards, expanders & chat inputs
+textColor = "#0F172A"                 # Deep slate charcoal for high contrast
+borderColor = "#E2E8F0"               # Subtle hairline borders
+showSidebarBorder = true
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+font = "sans serif"
+codeFont = "monospace"
+baseFontSize = 15
+metricValueFontSize = "1.55rem"
+metricValueFontWeight = 700
+
+[theme.sidebar]
+backgroundColor = "#F1F5F9"           # Distinct cool-slate sidebar panel
+secondaryBackgroundColor = "#FFFFFF"  # White metric cards & selectbox inside sidebar
+borderColor = "#CBD5E1"
+[browser]
+gatherUsageStats = false

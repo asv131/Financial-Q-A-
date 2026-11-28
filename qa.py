@@ -141,6 +141,27 @@ def ask_with_sources(question: str, k: int = 5):
         )
     return generate("\n\n".join(ctx_parts), question), sources
 
+def key_metrics(ticker: str) -> dict:
+    df = pd.read_csv(OUTPUT_DIR / ticker / "financials" / "income_statement.csv")
+    if "dimension" in df.columns:
+        df = df[df["dimension"] != True]
+    cols = [c for c in df.columns if "(FY)" in str(c)]
+    cur, prev = cols[0], cols[1]
+
+    def get(labels):
+        for lbl in labels:
+            m = df[df["label"] == lbl]
+            if len(m):
+                return float(m.iloc[0][cur]) / 1e6, float(m.iloc[0][prev]) / 1e6
+        return None
+
+    return {
+        "period": cur.replace(" (FY)", ""),
+        "Revenue": get(["Net sales", "Revenue", "Revenues"]),
+        "Operating income": get(["Operating income", "Income from operations"]),
+        "Net income": get(["Net income"]),
+    }
+
 if __name__ == "__main__":
     while True:
         q = input("\nQuestion (or 'quit'): ").strip()
