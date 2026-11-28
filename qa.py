@@ -119,6 +119,27 @@ def ask(question: str, k: int = 5) -> str:
         )
     return generate("\n\n".join(ctx_parts), question)
 
+def ask_with_sources(question: str, k: int = 5):
+    tickers = detect_tickers(question)
+    if not tickers:
+        return ("Which company do you mean? I have filings for: "
+                + ", ".join(TICKERS) + ".", [])
+
+    ctx_parts, sources = [], []
+    for t in tickers:
+        hits = col.query(query_texts=[question], n_results=k,
+                         where={"ticker": t})
+        docs, metas = hits["documents"][0], hits["metadatas"][0]
+        for d, m in zip(docs, metas):
+            sources.append({"ticker": t, "item": m["item"], "text": d})
+        text_ctx = "\n\n".join(
+            f"[{t} Item {m['item']}]\n{d}" for d, m in zip(docs, metas)
+        )
+        ctx_parts.append(
+            f"# {t} financial statements\n{load_financials(t)}\n\n"
+            f"# {t} filing text\n{text_ctx}"
+        )
+    return generate("\n\n".join(ctx_parts), question), sources
 
 if __name__ == "__main__":
     while True:
