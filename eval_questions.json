@@ -7,5 +7,21 @@
   {"q": "How did total net sales change from fiscal 2025 to fiscal 2026?", "expect": ["15.1", "15%"]},
   {"q": "What were Services net sales in fiscal 2026?", "expect": ["123,301"]},
   {"q": "What will Apple's revenue be in fiscal 2027?", "expect": ["Not found"]},
-  {"q": "What was Microsoft's revenue in fiscal 2026?", "expect": ["Not found"]}
+  {"q": "What was Microsoft's revenue in fiscal 2026?", "expect": ["Not found"]},
+    {"q": "How did operating income change from fiscal 2024 to fiscal 2026?", "expect": ["34,847", "28.3", "28.28"]},
+  {"q": "What was the percentage growth in net income from fiscal 2025 to fiscal 2026?", "expect": ["18.0", "18%"]},
+  {"q": "What was Apple's gross margin percentage in fiscal 2026?", "expect": ["48.8", "48.78", "48.79"]},
+  {"q": "What was research and development as a percentage of net sales in fiscal 2026?", "expect": ["9.6", "9.56", "9.57"]},
+  {"q": "By how much did Services net sales grow from fiscal 2025 to fiscal 2026, in dollars?", "expect": ["14,143"]},
+  {"q": "What was the Products gross margin percentage in fiscal 2026?", "expect": ["39.3", "39.28"]},
+  {"q": "What was the Services gross margin percentage in fiscal 2026?", "expect": ["76.2", "76.19"]},
+  {"q": "What was the effective tax rate in fiscal 2025?", "expect": ["15.6", "15.61"]},
+  {"q": "How much did net sales grow from fiscal 2024 to fiscal 2025?", "expect": ["6.4", "25,126"]},
+  {"q": "What was diluted EPS growth from fiscal 2025 to fiscal 2026?", "expect": ["20.4", "1.52"]},
+  {"q": "What were iPhone net sales in fiscal 2026?", "expect": ["254,098"]},
+  {"q": "What were total operating expenses in fiscal 2026?", "expect": ["75,539"]},
+  {"q": "What was Apple's revenue in India in fiscal 2026?", "expect": ["Not found"]},
+  {"q": "Who is Apple's largest customer by name?", "expect": ["Not found"]},
+  {"q": "What was Apple's stock price at the end of fiscal 2026?", "expect": ["Not found"]},
+  {"q": "What was Apple's net income in fiscal 2026 according to the Microsoft 10-K?", "expect": ["Not found"]}
 ]

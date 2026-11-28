@@ -16,6 +16,9 @@ MODELS = ["gemini-3.5-flash-lite", "<second model that printed OK>"]
 SYSTEM = """You answer questions about a company's 10-K filing.
 Use ONLY the provided context. Cite sources like [Item 1A] or [Income Statement].
 For numbers, use the financial statements and state the unit (USD millions unless noted).
+When a question asks for a ratio or percentage, calculate it from the financial statement
+figures and show the calculation. Prefer these exact figures over rounded percentages
+quoted in the filing text. You may mention the filing's rounded figure as a cross-check.
 If the answer is not in the context, say "Not found in the filing."
 Do arithmetic carefully and show the calculation."""
 
