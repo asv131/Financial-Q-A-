@@ -37,7 +37,15 @@ def load_financials(ticker: str) -> str:
         if "abstract" in df.columns:
             df = df[df["abstract"] != True]
 
-        year_cols = [c for c in df.columns if "(FY)" in str(c)]
+        if name == "balance_sheet":
+            seen, new = {}, []
+            for lbl in df["label"]:
+                seen[lbl] = seen.get(lbl, 0) + 1
+                new.append(lbl if seen[lbl] == 1 else f"{lbl} (non-current)")
+            df = df.copy()
+            df["label"] = new
+
+        year_cols = [c for c in df.columns if "(FY)" in str(c) or str(c)[:2] == "20"]
         df = df[["label"] + year_cols].copy()
 
         for c in year_cols:

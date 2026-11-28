@@ -8,7 +8,7 @@
   {"q": "What were Services net sales in fiscal 2026?", "expect": ["123,301"]},
   {"q": "What will Apple's revenue be in fiscal 2027?", "expect": ["Not found"]},
   {"q": "What was Microsoft's revenue in fiscal 2026?", "expect": ["Not found"]},
-    {"q": "How did operating income change from fiscal 2024 to fiscal 2026?", "expect": ["34,847", "28.3", "28.28"]},
+  {"q": "How did operating income change from fiscal 2024 to fiscal 2026?", "expect": ["34,847", "28.3", "28.28"]},
   {"q": "What was the percentage growth in net income from fiscal 2025 to fiscal 2026?", "expect": ["18.0", "18%"]},
   {"q": "What was Apple's gross margin percentage in fiscal 2026?", "expect": ["48.8", "48.78", "48.79"]},
   {"q": "What was research and development as a percentage of net sales in fiscal 2026?", "expect": ["9.6", "9.56", "9.57"]},
@@ -23,5 +23,17 @@
   {"q": "What was Apple's revenue in India in fiscal 2026?", "expect": ["Not found"]},
   {"q": "Who is Apple's largest customer by name?", "expect": ["Not found"]},
   {"q": "What was Apple's stock price at the end of fiscal 2026?", "expect": ["Not found"]},
-  {"q": "What was Apple's net income in fiscal 2026 according to the Microsoft 10-K?", "expect": ["Not found"]}
+  {"q": "What was Apple's net income in fiscal 2026 according to the Microsoft 10-K?", "expect": ["Not found"]},
+  {"q": "What were total assets at the end of fiscal 2026?", "expect": ["404,548"]},
+  {"q": "What were total liabilities at the end of fiscal 2026?", "expect": ["292,455"]},
+  {"q": "What were total current assets at the end of fiscal 2026?", "expect": ["173,857"]},
+  {"q": "What were total current liabilities at the end of fiscal 2026?", "expect": ["169,915"]},
+  {"q": "What was the current ratio at the end of fiscal 2026?", "expect": ["1.02", "1.023"]},
+  {"q": "What was total term debt (current and non-current) at the end of fiscal 2026?", "expect": ["78,114"]},
+  {"q": "What was total debt including commercial paper at the end of fiscal 2026?", "expect": ["80,111"]},
+  {"q": "How much did inventories change from fiscal 2025 to fiscal 2026?", "expect": ["8,823"]},
+  {"q": "What was cash and cash equivalents at the end of fiscal 2026?", "expect": ["36,305"]},
+  {"q": "What was the long-term marketable securities balance at the end of fiscal 2026?", "expect": ["80,213"]},
+  {"q": "What was total shareholders' equity at the end of fiscal 2026?", "expect": ["112,093"]},
+  {"q": "What was the debt-to-equity ratio at the end of fiscal 2026 using total debt including commercial paper?", "expect": ["0.71", "0.714"]}
 ]
