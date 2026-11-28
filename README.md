@@ -3,8 +3,6 @@
 Ask questions about Apple, Microsoft and Alphabet 10-K filings and get
 cited answers. Numbers come from structured XBRL data, not from text.
 
-![App screenshot](docs/screenshot.png)
-
 ## How it works
 1. **Download** each company's latest 10-K from SEC EDGAR
 2. **Parse** the filing HTML into Items (1, 1A, 7, 8, ...)
