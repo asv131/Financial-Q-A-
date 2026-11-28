@@ -7,4 +7,5 @@ OUTPUT_DIR = BASE_DIR / "output"
 USER_NAME = "Avneet Singh"
 EMAIL = "youractual@gmail.com"                  # use your real email (SEC requires it)
 
+TICKERS =["AAPL", "MSFT", "GOOGL"]
 TICKER = "AAPL"

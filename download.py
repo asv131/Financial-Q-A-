@@ -9,5 +9,5 @@ def download_10k(ticker: str, limit: int = 1):
 
 
 if __name__ == "__main__":
-    from config import TICKER
-    download_10k(TICKER)
+    for t in TICKERS:
+     download_10k(t)
