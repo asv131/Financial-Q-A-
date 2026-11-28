@@ -51,5 +51,13 @@
   {"q": "What was Microsoft's gross margin percentage in fiscal 2026?", "expect": ["67.9", "67.94"]},
   {"q": "What was Microsoft's effective tax rate in fiscal 2026?", "expect": ["19.4", "19.40"]},
   {"q": "Compare Apple's and Microsoft's operating margin.", "expect": ["46.8", "46.78"]},
-  {"q": "What was revenue last year?", "expect": ["Which company"]}
+  {"q": "What was revenue last year?", "expect": ["Which company"]},
+    {"q": "What were Alphabet's revenues in fiscal 2025?", "expect": ["402,836"]},
+  {"q": "What was Alphabet's net income in fiscal 2025?", "expect": ["132,170"]},
+  {"q": "What was Alphabet's operating income in fiscal 2025?", "expect": ["129,039"]},
+  {"q": "What was Alphabet's diluted EPS in fiscal 2025?", "expect": ["10.81"]},
+  {"q": "What was Alphabet's operating margin in fiscal 2025?", "expect": ["32.0", "32.03"]},
+  {"q": "What was Alphabet's effective tax rate in fiscal 2025?", "expect": ["16.8", "16.78"]},
+  {"q": "How much did Alphabet's revenues grow from fiscal 2024 to fiscal 2025?", "expect": ["15.1", "15.09", "52,818"]},
+  {"q": "What will Alphabet's revenue be in fiscal 2026?", "expect": ["Not found"]}
 ]
