@@ -35,5 +35,13 @@
   {"q": "What was cash and cash equivalents at the end of fiscal 2026?", "expect": ["36,305"]},
   {"q": "What was the long-term marketable securities balance at the end of fiscal 2026?", "expect": ["80,213"]},
   {"q": "What was total shareholders' equity at the end of fiscal 2026?", "expect": ["112,093"]},
-  {"q": "What was the debt-to-equity ratio at the end of fiscal 2026 using total debt including commercial paper?", "expect": ["0.71", "0.714"]}
+  {"q": "What was the debt-to-equity ratio at the end of fiscal 2026 using total debt including commercial paper?", "expect": ["0.71", "0.714"]},
+    {"q": "How much cash did operating activities generate in fiscal 2026?", "expect": ["145,097"]},
+  {"q": "How much did Apple spend on share repurchases in fiscal 2026?", "expect": ["86,390"]},
+  {"q": "How much did Apple pay in dividends in fiscal 2026?", "expect": ["15,721"]},
+  {"q": "What were capital expenditures (payments for property, plant and equipment) in fiscal 2026?", "expect": ["9,041"]},
+  {"q": "What was free cash flow in fiscal 2026?", "expect": ["136,056"]},
+  {"q": "What was depreciation and amortization in fiscal 2026?", "expect": ["13,423"]},
+  {"q": "How did operating cash flow change from fiscal 2025 to fiscal 2026?", "expect": ["33,615", "30.1", "30.2"]},
+  {"q": "What was net cash used in financing activities in fiscal 2026?", "expect": ["127,446"]}
 ]
